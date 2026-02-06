@@ -79,7 +79,7 @@
    color: blue;
    font-style: normal;
    display: flex;
-}
+   }
 .form11{
    padding-top: 35px;
          
@@ -110,4 +110,53 @@
 .Email11{
    width: 300px;
    margin-bottom: 30px;
+}
+
+/*signup.html*/
+.header{
+   background: #3b5998;
+   color: white;
+   display:flex;
+   align-items: center;
+}
+.header h1{
+   padding-right: 10px;
+   margin-left: 400px;
+}
+.header button{
+   background-color: green;
+   color:white;
+   margin-right: 900px;
+   height: 30px;
+   width: 100px;
+   font-size: 24px;
+}
+.bodysignup{
+   background-color: #f0f2f5;
+   font-size: 24px;
+}
+.main-container{
+    align-content: center;
+    margin-left: 400px;
+    font-size: 24px;
+}
+.containerboth{
+   background-color: white;
+   margin-right: 400px;
+   }
+.container1{
+            width: 700px;
+            height: 800px;
+            margin-right: 100px;
+            border-radius: 10px;
+            box-shadow: 2px 2px 6px;
+            text-align: center;
+            font-size: 24px;
+            
+}
+.container1 img{
+ padding-top: 30px;
+}
+.header{
+   font-size: 24px;
 }

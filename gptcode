@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Create a Page</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            background: #f0f2f5;
+        }
+
+        /* Header */
+        .header {
+            background: #3b5998;
+            color: white;
+            padding: 12px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .header .logo {
+            font-size: 26px;
+            font-weight: bold;
+        }
+
+        .header button {
+            background: #42b72a;
+            border: none;
+            color: white;
+            padding: 8px 14px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        /* Main content */
+        .container {
+            max-width: 900px;
+            margin: 50px auto;
+            text-align: center;
+        }
+
+        h1 {
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            color: #606770;
+            margin-bottom: 40px;
+        }
+
+        /* Cards */
+        .cards {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+        }
+
+        .card {
+            background: white;
+            width: 360px;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+        }
+
+        .card img {
+            width: 120px;
+            margin-bottom: 20px;
+        }
+
+        .card h2 {
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #606770;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        .card button {
+            background: #e4e6eb;
+            border: none;
+            padding: 8px 20px;
+            border-radius: 4px;
+            cursor: not-allowed;
+            color: #8a8d91;
+            font-weight: bold;
+        }
+
+        @media (max-width: 800px) {
+            .cards {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        <div class="logo">facebook</div>
+        <button>Sign Up</button>
+    </div>
+
+    <!-- Main -->
+    <div class="container">
+        <h1>Create a Page</h1>
+        <p class="subtitle">
+            Connect your business, yourself or your cause to the worldwide community of people on Facebook.
+            To get started, choose a Page category.
+        </p>
+
+        <div class="cards">
+            <!-- Card 1 -->
+            <div class="card">
+                <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Business">
+                <h2>Business or Brand</h2>
+                <p>
+                    Showcase your products and services, spotlight your brand and
+                    reach more customers on Facebook.
+                </p>
+                <button>Get Started</button>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card">
+                <img src="https://cdn-icons-png.flaticon.com/512/942/942833.png" alt="Community">
+                <h2>Community or Public Figure</h2>
+                <p>
+                    Connect and share with people in your community, organization,
+                    team, group or club.
+                </p>
+                <button>Get Started</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
